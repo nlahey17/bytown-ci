@@ -1,0 +1,3 @@
+Q1: Package uses needs:test to force package to wait until the test is finished, to ensure the tests pass before more work is completed unnecessarily. When the test fails, the actions stop and package is skipped
+Q2: Continuous delivery is manual, andn make sure code is in a deployable state, while continuous deployment is automatic and pushed to live environments
+Q3: Jenkins is open source and run on a local machine, github actions is hosted online by github. Jenkins would be chosen for data privacy or custom requirements 
